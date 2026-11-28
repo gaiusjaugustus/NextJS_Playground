@@ -23,8 +23,12 @@
 }
  
 function HomePage() {
+  let iterator =0;
   const names = ['Ada Lovelace', 'Grace Hopper', 'Margaret Hamilton'];
- 
+
+  function handleClick() {
+    iterator+=1
+  }
   return (
     <div>
       <Header title="Develop. Preview. Ship." />
@@ -33,7 +37,7 @@ function HomePage() {
           <li key={name}>{name}</li>
         ))}
       </ul>
-      <button>Like</button>
+      <button onClick={handleClick}>Like - {iterator}</button>
     </div>
   );
 }
