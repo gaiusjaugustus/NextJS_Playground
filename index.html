@@ -1,8 +1,14 @@
-<script type="text/javascript">
-  const app = document.getElementById('app');
-  const header = document.createElement('h1');
-  const text = 'Develop. Preview. Ship.';
-  const headerContent = document.createTextNode(text);
-  header.appendChild(headerContent);
-  app.appendChild(header);
-</script>
+function Header() {
+  return <h1>Develop. Preview. Ship.</h1>;
+}
+ 
+function HomePage() {
+  return (
+    <div>
+      <Header />
+    </div>
+  );
+}
+ 
+const root = createRoot(domNode);
+root.render(<HomePage />);
