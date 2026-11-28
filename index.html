@@ -18,18 +18,17 @@
       import React from 'react';
       import { createRoot } from 'react-dom/client';
  const domNode = document.getElementById('app');
-      function Header() {
-  return <h1>Develop. Preview. Ship.</h1>;
+      function Header({ title }) {
+  return <h1>{title ? title : 'Default title'}</h1>;
 }
-
-      function HomePage() {
+ 
+function HomePage() {
   return (
     <div>
-      {/* Nesting the Header component */}
-      <Header />
+      <Header title="Yoyoyo" />
     </div>
   );
-      }
+}
  
 const root = createRoot(domNode);
 root.render(<HomePage />);
